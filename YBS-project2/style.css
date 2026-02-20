@@ -1,0 +1,208 @@
+/* GLOBAL */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #0f0f12;
+    color: white;
+    text-align: center;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 80px;
+    position: fixed;
+    width: 100%;
+    background: rgba(15,15,18,0.7);
+    backdrop-filter: blur(20px);
+    z-index: 100;
+}
+
+.logo {
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ccc;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: white;
+}
+
+/* HERO */
+.hero {
+    padding-top: 180px;
+    padding-bottom: 100px;
+    animation: fadeIn 2s forwards;
+    opacity: 0;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: 600;
+}
+
+.hero-sub {
+    color: #aaa;
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* PREMIUM BUTTON */
+.preorder-btn {
+    margin-top: 40px;
+    padding: 14px 45px;
+    font-size: 15px;
+    border-radius: 30px;
+    border: none;
+    background: white;
+    color: black;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+.preorder-btn:hover {
+    background: #00bfff;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* IMAGE ROTATION */
+.image-section {
+    padding: 60px 0;
+}
+
+.product-image {
+    width: 350px;
+    animation: rotateImage 15s linear infinite;
+}
+
+/* FEATURES */
+.features {
+    padding: 100px 80px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.feature-item {
+    background: #16161c;
+    padding: 30px;
+    border-radius: 20px;
+    opacity: 0;
+    animation: slideIn 1s forwards;
+}
+
+.feature-item:nth-child(1){animation-delay:0.2s;}
+.feature-item:nth-child(2){animation-delay:0.4s;}
+.feature-item:nth-child(3){animation-delay:0.6s;}
+.feature-item:nth-child(4){animation-delay:0.8s;}
+
+/* PRODUCTS */
+.products {
+    padding: 100px 80px;
+}
+
+.product-grid {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.card {
+    background: #16161c;
+    padding: 40px;
+    border-radius: 25px;
+    width: 230px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.mercury { transform: scale(0.9); }
+.earth { transform: scale(1); }
+.jupiter { transform: scale(1.1); }
+
+/* PREMIUM FEATURED */
+.featured {
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 0 40px rgba(255,255,255,0.08);
+}
+
+.featured-label {
+    background: white;
+    color: black;
+    font-size: 12px;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    display: inline-block;
+}
+
+.price {
+    display: block;
+    margin-top: 20px;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+/* COMPARE */
+.compare {
+    padding: 100px 80px;
+}
+
+table {
+    margin: 40px auto;
+    border-collapse: collapse;
+    width: 70%;
+}
+
+th, td {
+    padding: 15px;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    color: #aaa;
+}
+
+/* FOOTER */
+.footer {
+    padding: 40px;
+    color: #777;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes rotateImage {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-40px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
